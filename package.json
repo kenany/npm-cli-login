@@ -31,7 +31,7 @@
     "test": "mocha tests"
   },
   "dependencies": {
-    "npm-profile": "^13.0.1"
+    "npm-profile": "^13.0.2"
   },
   "devDependencies": {
     "@semantic-release/changelog": "7.0.0",
